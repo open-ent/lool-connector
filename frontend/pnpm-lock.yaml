@@ -85,7 +85,7 @@ importers:
         version: 18.3.7(@types/react@18.3.24)
       '@vitejs/plugin-react':
         specifier: 4.7.0
-        version: 4.7.0(vite@6.4.4)
+        version: 4.7.0(vite@6.4.5)
       eslint:
         specifier: 9.35.0
         version: 9.35.0
@@ -111,11 +111,11 @@ importers:
         specifier: 8.20.0
         version: 8.20.0(eslint@9.35.0)(typescript@5.7.2)
       vite:
-        specifier: 6.4.4
-        version: 6.4.4
+        specifier: 6.4.5
+        version: 6.4.5
       vite-tsconfig-paths:
         specifier: 5.1.4
-        version: 5.1.4(typescript@5.7.2)(vite@6.4.4)
+        version: 5.1.4(typescript@5.7.2)(vite@6.4.5)
       vitest:
         specifier: 2.1.9
         version: 2.1.9(jsdom@25.0.1)
@@ -808,7 +808,7 @@ packages:
       react: ^18.0.0 || ^19.0.0
 
   '@open-ent/react@2.5.30-patched':
-    resolution: {integrity: sha512-MiesVTPZsPNmt9G0ACtatZL/DnvZx+sqX2f6PNlrZKhAJqySL8Psw4mUUleqYQAlpjBxgxtLe/4PlMmhMzCCFQ==, tarball: https://npm.pkg.github.com/download/@open-ent/react/2.5.30-patched/d4ccb9c960a116b8f0ef102cfe51ba1e84f86ee8}
+    resolution: {integrity: sha512-PT8L0TKvlc7FnYJpoAS/LwrJRQEwnDunALIVNAuJ1yHSLmm63sxpEzZ7CPe7HOZxJLeuRpJ3gkyt6monW3dsvA==, tarball: https://npm.pkg.github.com/download/@open-ent/react/2.5.30-patched/ee90271caa9d4b059422e62390554bf2fc2d4bc8}
     peerDependencies:
       '@react-spring/web': 9.7.5
       '@tanstack/react-query': 5.81.5
@@ -821,7 +821,7 @@ packages:
       react-i18next: 14.1.3
 
   '@open-ent/tiptap-extensions@2.5.30-patched':
-    resolution: {integrity: sha512-AeLlrMNoc+fE/0Famrpb2oNywutY2MazH4WHqAV+WbLnoMeUKle/0N3J5XNqNoM8/wTKWjFNTZOfg3zyLs+CFg==, tarball: https://npm.pkg.github.com/download/@open-ent/tiptap-extensions/2.5.30-patched/841f93600ed39554fdd35eeae6a8f2095d348fdf}
+    resolution: {integrity: sha512-QBc8qE/lGKoVTlwHl81dION/9vfEbNEeOJLEMgeLVAdM4yUzDaPWQJlYJ3x8Y3sNe8+vVnSVwT7EvtTEi4/lbA==, tarball: https://npm.pkg.github.com/download/@open-ent/tiptap-extensions/2.5.30-patched/3284e90df857ff59f74f40be31a5aa30446850c7}
     peerDependencies:
       '@tiptap/core': 2.11.0
       '@tiptap/pm': 2.11.0
@@ -3049,8 +3049,8 @@ packages:
       terser:
         optional: true
 
-  vite@6.4.4:
-    resolution: {integrity: sha512-xGjU/SyjeNyb0E4KxXBvYz/1C+3JXuujvf2hXNOtnlcE+58o5ajd9N2/n2VhkiJvpCP2qQasnUpx5PXNeI+p1Q==}
+  vite@6.4.5:
+    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -4554,7 +4554,7 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@vitejs/plugin-react@4.7.0(vite@6.4.4)':
+  '@vitejs/plugin-react@4.7.0(vite@6.4.5)':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.7)
@@ -4562,7 +4562,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 6.4.4
+      vite: 6.4.5
     transitivePeerDependencies:
       - supports-color
 
@@ -6279,13 +6279,13 @@ snapshots:
       - supports-color
       - terser
 
-  vite-tsconfig-paths@5.1.4(typescript@5.7.2)(vite@6.4.4):
+  vite-tsconfig-paths@5.1.4(typescript@5.7.2)(vite@6.4.5):
     dependencies:
       debug: 4.4.3
       globrex: 0.1.2
       tsconfck: 3.1.6(typescript@5.7.2)
     optionalDependencies:
-      vite: 6.4.4
+      vite: 6.4.5
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -6298,7 +6298,7 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  vite@6.4.4:
+  vite@6.4.5:
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
