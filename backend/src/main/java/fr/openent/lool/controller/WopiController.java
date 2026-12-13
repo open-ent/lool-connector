@@ -142,7 +142,15 @@ public class WopiController extends ControllerHelper {
                         JsonObject storageBody = storageEvent.right().getValue();
                         Handler<Either<String, JsonObject>> updateHandler = updateEvent -> {
                             if (updateEvent.isRight()) {
-                                request.response().setStatusCode(200).end();
+                                // WOPI : la réponse porte l'heure de la sauvegarde (UTC) ; sans elle,
+                                // Collabora garde l'heure d'ouverture (« Dernière sauvegarde : -2 min »).
+                                // L'heure du serveur vaut pour les deux chemins : la sauvegarde
+                                // automatique ne touche que la révision, pas « modified » du document.
+                                final java.text.SimpleDateFormat utc = new java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'");
+                                utc.setTimeZone(java.util.TimeZone.getTimeZone("UTC"));
+                                request.response().setStatusCode(200)
+                                        .putHeader("Content-Type", "application/json")
+                                        .end(new JsonObject().put(Field.LASTMODIFIEDTIME, utc.format(new java.util.Date())).encode());
                             } else {
                                 renderError(request);
                             }
