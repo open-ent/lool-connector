@@ -32,6 +32,25 @@ public class DateHelper {
      * @param format            the format wished
      * @return Simple date format as string
      */
+    /**
+     * Date WOPI (LastModifiedTime) : ISO 8601 en UTC, suffixée « Z ». Le champ « modified » du
+     * workspace est écrit dans le fuseau du serveur, sans indication ; sans « Z », Collabora le
+     * lisait comme une heure locale du navigateur (« Dernière sauvegarde : -1 h » à Paris).
+     *
+     * @param date          date à convertir
+     * @param formattedDate format de {@code date}, interprété dans le fuseau du serveur
+     */
+    public static String getUtcIsoString(String date, String formattedDate) {
+        try {
+            SimpleDateFormat utc = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'");
+            utc.setTimeZone(TimeZone.getTimeZone("UTC"));
+            return utc.format(parse(date, formattedDate));
+        } catch (ParseException err) {
+            LOGGER.error("[Lool@DateHelper::getUtcIsoString] Failed to parse date " + date, err);
+            return date;
+        }
+    }
+
     public static String getDateString(String date, String formattedDate, String format) {
         try {
             Date parsedDate = parse(date, formattedDate);

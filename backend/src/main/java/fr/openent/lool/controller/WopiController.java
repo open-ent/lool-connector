@@ -70,7 +70,7 @@ public class WopiController extends ControllerHelper {
                                 .put(Field.USERID, token.getUser())
                                 .put(Field.USERFRIENDLYNAME, token.getDisplayName())
                                 .put(Field.VERSION, DateHelper.getDateString(document.getString(Field.MODIFIED), DateHelper.MONGO_DATE_FORMAT, DateHelper.SQL_FORMAT))
-                                .put(Field.LASTMODIFIEDTIME, DateHelper.getDateString(document.getString(Field.MODIFIED), DateHelper.MONGO_DATE_FORMAT, DateHelper.SQL_FORMAT))
+                                .put(Field.LASTMODIFIEDTIME, DateHelper.getUtcIsoString(document.getString(Field.MODIFIED), DateHelper.MONGO_DATE_FORMAT))
                                 .put(Field.USERCANWRITE, canWrite);
 
                         //fix insert image in OnlyOffice
